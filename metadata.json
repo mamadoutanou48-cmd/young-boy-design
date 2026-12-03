@@ -1,0 +1,8 @@
+{
+  "name": "La Table Teranga — Commande à table par QR",
+  "description": "Application de commande par QR code et écran cuisine en direct pour restaurants au Sénégal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

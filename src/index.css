@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette principale définie à un seul endroit */
+  --color-ink: #17140F;
+  --color-ivory: #F6F1E8;
+  --color-gold: #D4AF6A;
+  --color-card: #FFFCF6;
+  --color-sand: #E6DCC8;
+
+  /* Typographies */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --accent-gold: #D4AF6A;
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Masquer la barre de défilement horizontale tout en conservant le défilement tactile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
